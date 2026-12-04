@@ -2,8 +2,6 @@
 #include "ESP8266WebServer.h"
 ESP8266WebServer server(80);
 
-const char* ssid = "Kvantorium75"; 
-const char* password = "TechKvant75!";
 byte tries = 10; 
 
 void setup(){
